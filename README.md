@@ -28,7 +28,7 @@ Management questions addressed:
 ├── docs/
 │   ├── Business_Questions_Answers.md
 │   ├── Cleaning_Log.md
-│   ├── Data_Quality_Issue_Log.md
+│   ├── Data_Quality_Issue_Log.ipynb
 │   ├── Executive_Summary.md
 │   ├── Final_Business_Recommendations.md
 │   ├── Looker_Studio_Link.md
