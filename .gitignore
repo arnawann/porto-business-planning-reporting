@@ -1,0 +1,10 @@
+# Python & Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Optional: keep CSV as primary raw source
+data/raw/*.xlsx
