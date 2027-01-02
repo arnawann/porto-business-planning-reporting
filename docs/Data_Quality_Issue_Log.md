@@ -11,6 +11,6 @@
 | ID | Issue | Column | Affected Rows | Scope / Notes | Planned Action |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | DQ-01 | Missing values | `Actual_Expense_Rp` | 3 | IT (`2023-06`), Operations (`2024-02`), HR (`2024-11`) | Impute with department median |
-| DQ-02 | Category inconsistency | `Department` | 2 | 2 variants modified (out of 3 total forms: "Marketing", "Marketing ", "marketing") to unify as "Marketing" | Trim whitespace & title case |
+| DQ-02 | Category inconsistency | `Department` | 2 | 2 non-standard forms ("Marketing ", "marketing") standardized to "Marketing" | Trim whitespace & title case |
 | DQ-03 | Out-of-range score | `KPI_Score` | 1 | HR (`2023-10`) above `100` | Cap at `100.0` |
 | DQ-04 | Extreme outlier | `Actual_Expense_Rp` | 1 | IT (`2024-05`) spike outside IQR | Verify context & replace with IT median |
